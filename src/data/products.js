@@ -64,7 +64,7 @@ export const heroSlides = [
 // Curated gifts carousel
 // ---------------------------------------------------------------------------
 export const curated = [
-  { id: 'c1', title: 'Celebration Hampers', href: '/categories/birthday' },
+  { id: 'c1', title: 'Celebration Hampers', href: '/categories/celebration' },
   { id: 'c2', title: 'Birthday Selection', href: '/categories/birthday' },
   { id: 'c3', title: 'Anniversary Range', href: '/categories/anniversary' },
   { id: 'c4', title: 'Personalised Games', href: '/categories/customize-gifts' },
