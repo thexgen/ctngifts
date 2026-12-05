@@ -17,6 +17,14 @@
     "wedding": "banners/wedding.jpg",
     "bulk": "banners/bulk.jpg"
   },
+  "curated": {
+    "c1": "curated/celebration-hampers.jpg",
+    "c2": "curated/birthday-selection.jpg",
+    "c3": "curated/anniversary-range.jpg",
+    "c4": "curated/personalised-games.jpg",
+    "c5": "curated/festive-favourites.jpg",
+    "c6": "curated/sweet-surprises.jpg"
+  },
   "wallOfFame": [
     "wall-of-fame/1.jpg",
     "wall-of-fame/2.jpg"

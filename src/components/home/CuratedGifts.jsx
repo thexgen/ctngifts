@@ -6,6 +6,9 @@ import SectionHeader from '../ui/SectionHeader.jsx';
 import Reveal from '../ui/Reveal.jsx';
 import ImagePlaceholder from '../ui/ImagePlaceholder.jsx';
 
+import { getImage } from '../../utils/images.js';
+import SmartImage from '../ui/SmartImage.jsx';
+
 /** Four-up image carousel of curated collections. */
 export default function CuratedGifts() {
   return (
@@ -24,7 +27,12 @@ export default function CuratedGifts() {
             renderItem={(item) => (
               <Link to={item.href} className="group block">
                 <div className="aspect-[4/5] overflow-hidden rounded-lg bg-blush/30">
-                  <ImagePlaceholder className="h-full w-full transition-transform duration-700 group-hover:scale-105" />
+                  <SmartImage
+                    src={getImage('curated', item.id)}
+                    alt={item.title}
+                    ratio="h-full"
+                    className="transition-transform duration-700 group-hover:scale-105"
+                  />
                 </div>
                 <div className="mt-4 flex items-center justify-center gap-2">
                   <p className="text-center text-[11px] font-semibold uppercase tracking-[0.16em] text-ink transition group-hover:text-gold">
